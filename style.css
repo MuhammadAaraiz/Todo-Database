@@ -1,0 +1,129 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+
+    min-height: 100vh;
+    background-color: #645dee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main_div {
+    width: 380px;
+    border-radius: 15px;
+    padding: 30px;
+    background-color: whitesmoke;
+}
+
+.todo_div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+
+}
+
+.main_div h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #1f2933;
+
+}
+
+.todo_div input {
+    border: 1px solid #d1d5db;
+    outline: none;
+    width: 300px;
+    border-radius: 7px;
+    padding: 10px;
+    font-size: 14px;
+
+}
+
+.todo_div button {
+    font-weight: 500;
+    color: whitesmoke;
+    cursor: pointer;
+    background: #4f46e5;
+    border: 1px solid #d1d5db;
+    width: 80px;
+    border-radius: 7px;
+    padding: 10px;
+}
+
+.todo_div button:hover {
+    background: #4338ca;
+}
+
+@media screen and (max-width: 370px) {
+    .main_div {
+        width: 300px;
+
+    }
+}
+
+ul {
+    list-style: none;
+}
+
+.actions {
+    display: flex;
+
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 14px;
+    background: #f9fafb;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+li span {
+    flex: 1;
+    font-size: 14px;
+    color: #111827;
+}
+
+
+.edit {
+    font-weight: 500;
+    cursor: pointer;
+    border: 1px solid #d1d5db;
+    width: 50px;
+    border-radius: 5px;
+    padding: 5px;
+    margin-right: 5px;
+    background: #e0e7ff;
+    color: #3730a3;
+}
+
+.delete {
+    font-weight: 500;
+    cursor: pointer;
+    border: 1px solid #d1d5db;
+    width: 50px;
+    border-radius: 5px;
+    padding: 5px;
+    margin-right: 5px;
+    background: #e0e7ff;
+    color: #991b1b;
+}
+
+.edit:hover {
+    background: #c7d2fe;
+}
+
+.delete:hover {
+    background: #fecaca;
+}
